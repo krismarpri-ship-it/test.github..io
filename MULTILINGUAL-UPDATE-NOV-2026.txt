@@ -1,0 +1,22 @@
+ACC SERVICE — MULTILINGUAL WEBSITE UPDATE
+Date: 04 November 2026
+
+Languages in the site selector:
+- PL — Polski
+- EN — English
+- UK — Українська
+- RU — Русский
+- ES — Español
+
+Implementation:
+- English is the source language.
+- Polish and Russian use the existing built-in dictionaries.
+- Ukrainian and Spanish use the Google Translate website translation service for full-page translation.
+- Recruitment AI chatbot has dedicated Ukrainian and Spanish interface messages.
+- Candidate application form includes Polish, English, Ukrainian, Russian and Spanish communication-language choices.
+- Selected language is saved in browser local storage.
+- Privacy and cookie notices disclose the Google Translate service used for Ukrainian and Spanish.
+
+Deployment:
+Upload all files from this ZIP to the existing GitHub Pages repository, replacing the previous site files. Do not upload only index.html: the language engine, stylesheet and chatbot files are also updated.
+Test PL, EN, UK, RU and ES on desktop and mobile. Ukrainian and Spanish require an internet connection and access to Google Translate.

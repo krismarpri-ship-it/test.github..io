@@ -1,0 +1,19 @@
+MOBILE AI ASSISTANT UPDATE
+==========================
+
+The Recruitment AI interface is now responsive by device:
+
+- Mobile and tablet (up to 780 px):
+  - the assistant appears as a normal section inside the page;
+  - there is no floating popup or timed invitation;
+  - the chat stays usable while the on-screen keyboard is open;
+  - the message area scrolls independently;
+  - an "Ask Job AI" shortcut is available in the hero section.
+
+- Desktop:
+  - the existing compact floating chat remains available;
+  - the timed invitation continues to work;
+  - the original chat flow, languages and WhatsApp hand-off are unchanged.
+
+The assistant keeps the existing EN / PL / RU language support and does not
+send information automatically.
